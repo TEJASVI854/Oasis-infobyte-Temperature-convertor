@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="./temp.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Temperature Converter</h1>
+      <p class="subtitle">Convert between Celsius, Fahrenheit and Kelvin — type in any field.</p>
+    </header>
+
+    <section class="card">
+      <div class="row">
+        <label for="celsius">Celsius (°C)</label>
+        <input id="celsius" type="number" inputmode="decimal" placeholder="e.g. 25" />
+      </div>
+
+      <div class="row">
+        <label for="fahrenheit">Fahrenheit (°F)</label>
+        <input id="fahrenheit" type="number" inputmode="decimal" placeholder="e.g. 77" />
+      </div>
+
+      <div class="row">
+        <label for="kelvin">Kelvin (K)</label>
+        <input id="kelvin" type="number" inputmode="decimal" placeholder="e.g. 298.15" />
+      </div>
+
+      <div class="buttons">
+        <button id="resetBtn" type="button">Reset</button>
+        <button id="roundBtn" type="button" title="Toggle rounding">Toggle Rounding</button>
+      </div>
+
+      <footer class="note">
+        <small>Precision: <span id="precisionLabel">2</span> decimals</small>
+      </footer>
+    </section>
+
+    <section class="howto">
+      <h2>How to use</h2>
+      <ol>
+        <li>Type a temperature in any field.</li>
+        <li>The other two fields update automatically.</li>
+        <li>Use <strong>Toggle Rounding</strong> to switch between full precision and 2 decimal places.</li>
+      </ol>
+    </section>
+
+    <footer class="footer">OASIS INFOBYTE</footer>
+  </main>
+
+  <script src="temp.js"></script>
+</body>
+</html>
